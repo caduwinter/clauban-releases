@@ -1,7 +1,7 @@
 {
-  "version": "0.4.13",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.13/clauban.exe",
-  "sha256": "8aaf0e5d8e14af73047fc40d80d038e84a906ca0c6851a30f170528c79232d4a",
-  "notes": "Permissao respondida no terminal sai da barra, da doca e do notch. Abas voltam depois de o app cair, e o app avisa quando foi aberto de dentro do Claude. Links do terminal abrem com ctrl+clique, sem o aviso de inseguro e com o & inteiro. Ao vivo abre ~3x mais rapido e a Revisar ficou mais leve. Paleta ctrl+espaco com lista e previa ao lado.",
-  "published_at": "2026-11-26T19:47:22.522Z"
+  "version": "0.4.14",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.14/clauban.exe",
+  "sha256": "2df844bf161c0dc46adfb71741493084943d4aaea45d573c136afb06d08cd77a",
+  "notes": "Ao vivo: o botao Revisar de cada painel ganhou uma setinha com Revisar, Abrir no VS Code (cada pasta do agente), Terminal nesta pasta e Copiar o caminho; sem nada para revisar, o icone abre a pasta direto no VS Code",
+  "published_at": "2026-11-30T13:11:22.927Z"
 }
