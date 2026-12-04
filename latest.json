@@ -1,7 +1,7 @@
 {
-  "version": "0.4.14",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.14/clauban.exe",
-  "sha256": "2df844bf161c0dc46adfb71741493084943d4aaea45d573c136afb06d08cd77a",
-  "notes": "Ao vivo: o botao Revisar de cada painel ganhou uma setinha com Revisar, Abrir no VS Code (cada pasta do agente), Terminal nesta pasta e Copiar o caminho; sem nada para revisar, o icone abre a pasta direto no VS Code",
-  "published_at": "2026-11-30T13:11:22.927Z"
+  "version": "0.4.15",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.15/clauban.exe",
+  "sha256": "25022885a186c8a110adb3ea78cd778881265fe0a92ec441877e61cedadbfe19",
+  "notes": "perfis com dados proprios lendo outra pasta do Claude, nome e data do cartao gravados na transcricao",
+  "published_at": "2026-12-04T15:27:19.834Z"
 }
