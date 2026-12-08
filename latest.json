@@ -1,7 +1,7 @@
 {
-  "version": "0.4.15",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.15/clauban.exe",
-  "sha256": "25022885a186c8a110adb3ea78cd778881265fe0a92ec441877e61cedadbfe19",
-  "notes": "perfis com dados proprios lendo outra pasta do Claude, nome e data do cartao gravados na transcricao",
-  "published_at": "2026-12-04T15:27:19.834Z"
+  "version": "0.4.16",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.16/clauban.exe",
+  "sha256": "a1c030c6c8e55e000af7a7e452ae8cdb5faa29c219bed0a392d9dc3c20b58dcd",
+  "notes": "Personas: agentes com nome, rosto (morcego) e memoria na lateral, com espiada propria; @nome na paleta ctrl+espaco para falar com elas. Licoes > Personas sugere personas e skills a partir do seu uso, com icone pelo Claude. Ao vivo: botao Auto-organizar (com desfazer) e icones novos na doca. Espiada nova: folhas solidas com caixa de texto de verdade (comandos /, historico, respostas rapidas, teclas 1/2/3 nas permissoes).",
+  "published_at": "2026-12-08T15:42:01.903Z"
 }
