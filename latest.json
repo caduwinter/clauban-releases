@@ -1,7 +1,7 @@
 {
-  "version": "0.4.16",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.16/clauban.exe",
-  "sha256": "a1c030c6c8e55e000af7a7e452ae8cdb5faa29c219bed0a392d9dc3c20b58dcd",
-  "notes": "Personas: agentes com nome, rosto (morcego) e memoria na lateral, com espiada propria; @nome na paleta ctrl+espaco para falar com elas. Licoes > Personas sugere personas e skills a partir do seu uso, com icone pelo Claude. Ao vivo: botao Auto-organizar (com desfazer) e icones novos na doca. Espiada nova: folhas solidas com caixa de texto de verdade (comandos /, historico, respostas rapidas, teclas 1/2/3 nas permissoes).",
-  "published_at": "2026-12-08T15:42:01.903Z"
+  "version": "0.4.17",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.17/clauban.exe",
+  "sha256": "a4901dc7bade6fe2b5f217984416b4f683a94f493f0e1c74c5db5341a49a1cf7",
+  "notes": "Personas: uma persona acompanha todas as conversas dela (o rosto mostra a mais urgente, com o numero quando ha mais de uma). A espiada virou a mesa da persona: lista de conversas, memoria e o historico real do chat, com atalhos para comecar e tamanho ajustavel que fica lembrado.",
+  "published_at": "2026-12-08T17:31:54.397Z"
 }
