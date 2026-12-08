@@ -1,7 +1,7 @@
 {
-  "version": "0.4.17",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.17/clauban.exe",
-  "sha256": "a4901dc7bade6fe2b5f217984416b4f683a94f493f0e1c74c5db5341a49a1cf7",
-  "notes": "Personas: uma persona acompanha todas as conversas dela (o rosto mostra a mais urgente, com o numero quando ha mais de uma). A espiada virou a mesa da persona: lista de conversas, memoria e o historico real do chat, com atalhos para comecar e tamanho ajustavel que fica lembrado.",
-  "published_at": "2026-12-08T17:31:54.397Z"
+  "version": "0.4.18",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.4.18/clauban.exe",
+  "sha256": "b186158f08f7e61f7051cab130412833a4e688db3f0652c17dacdae84454f4d1",
+  "notes": "Personas: apagar conversas com desfazer; mesa mais fluida (realces que deslizam, linhas animadas, abrir e fechar suaves); memoria com cartao no hover; o estado da persona muda na hora ao permitir, negar, responder ou parar, e a mesa nao pula mais de conversa.",
+  "published_at": "2026-12-08T18:13:39.463Z"
 }
