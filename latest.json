@@ -1,7 +1,7 @@
 {
-  "version": "0.5.5",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.5/clauban.exe",
-  "sha256": "9d6bc73fc2c23ec6d8d9636b33053eb9df1e33617dc0a32fa5373e835363fb7e",
-  "notes": "Terminais da mesa do Time nao ficam mais embaralhados depois de atualizar ou ao abrir: a conversa se redesenha na largura certa quando o Claude para. Depois de uma atualizacao o app abre onde voce estava, e conversa parada aparece como parada logo ao abrir.",
-  "published_at": "2026-12-09T16:33:40.200Z"
+  "version": "0.5.6",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.6/clauban.exe",
+  "sha256": "01a87c8e1a474a6f688746c95a923ec08f169edd8f3fe3ea4919addc17b582cf",
+  "notes": "Falar com uma persona sem escolher a conversa abre uma conversa nova (menos tokens), a nao ser que uma esteja te chamando; shift+enter na paleta manda na ultima. O prompt da mesa do Time manda so para o terminal escolhido; Toda a mesa so quando voce pede.",
+  "published_at": "2026-12-09T17:13:25.330Z"
 }
