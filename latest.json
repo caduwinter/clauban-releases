@@ -1,7 +1,7 @@
 {
-  "version": "0.5.4",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.4/clauban.exe",
-  "sha256": "7eb3a8adb7f21a6d1cc47fce599b5ba8dc31024aa10af18de3e2182da9199aa0",
-  "notes": "Ao abrir o app, as conversas que estavam abertas voltam a rodar sozinhas (as das personas primeiro). Botao direito em toda conversa (Time, mesa, lateral, Historico, Ao vivo, espiada) com Fechar, Apagar e Copiar contexto em JSON. Titulos das conversas em destaque e a previa do nome ao criar conversa pelo Time.",
-  "published_at": "2026-12-09T14:03:24.957Z"
+  "version": "0.5.5",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.5/clauban.exe",
+  "sha256": "9d6bc73fc2c23ec6d8d9636b33053eb9df1e33617dc0a32fa5373e835363fb7e",
+  "notes": "Terminais da mesa do Time nao ficam mais embaralhados depois de atualizar ou ao abrir: a conversa se redesenha na largura certa quando o Claude para. Depois de uma atualizacao o app abre onde voce estava, e conversa parada aparece como parada logo ao abrir.",
+  "published_at": "2026-12-09T16:33:40.200Z"
 }
