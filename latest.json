@@ -1,7 +1,7 @@
 {
-  "version": "0.5.6",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.6/clauban.exe",
-  "sha256": "01a87c8e1a474a6f688746c95a923ec08f169edd8f3fe3ea4919addc17b582cf",
-  "notes": "Falar com uma persona sem escolher a conversa abre uma conversa nova (menos tokens), a nao ser que uma esteja te chamando; shift+enter na paleta manda na ultima. O prompt da mesa do Time manda so para o terminal escolhido; Toda a mesa so quando voce pede.",
-  "published_at": "2026-12-09T17:13:25.330Z"
+  "version": "0.5.7",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.7/clauban.exe",
+  "sha256": "855bed530a6c10f81b86aec523d12441653edcaa7edfdde5979ba9f880890dbd",
+  "notes": "Fechar uma conversa em qualquer lugar (Ao vivo, abas, botao direito) tira ela da mesa do Time. Conversa aberta na mesa sem terminal retoma sozinha e ja abre no modo terminal.",
+  "published_at": "2026-12-09T17:39:15.634Z"
 }
