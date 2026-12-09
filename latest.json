@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.1/clauban.exe",
-  "sha256": "4c07861fd58eca609a959af6a140eb5624e04bff3fde3301ef4057c6f78c444f",
-  "notes": "Na caixa do chat agora da para escolher a permissao (Manual, Aceitar edicoes, Plano, Auto) e o modelo da conversa, e o texto das mensagens pode ser selecionado e copiado.",
-  "published_at": "2026-12-09T11:48:53.818Z"
+  "version": "0.5.2",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.2/clauban.exe",
+  "sha256": "15ddd27a07eb86135f92c60b3054fcd58bc192740f218a593581e799a4ccfd82",
+  "notes": "Sem os hooks instalados, a conversa que trabalha agora aparece em Trabalhando no Time (antes podia cair em Livres). Com a conversa aberta no Time, a tela usa a largura toda.",
+  "published_at": "2026-12-09T11:59:27.709Z"
 }
