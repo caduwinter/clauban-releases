@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.2/clauban.exe",
-  "sha256": "15ddd27a07eb86135f92c60b3054fcd58bc192740f218a593581e799a4ccfd82",
-  "notes": "Sem os hooks instalados, a conversa que trabalha agora aparece em Trabalhando no Time (antes podia cair em Livres). Com a conversa aberta no Time, a tela usa a largura toda.",
-  "published_at": "2026-12-09T11:59:27.709Z"
+  "version": "0.5.3",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.3/clauban.exe",
+  "sha256": "a2eaf0d8042891fdf7862ec780f119555af53a63eef5a5de7eae9f3cfe664d8d",
+  "notes": "No Time: clique numa conversa para pôla na mesa ao lado (varios terminais vivos, com um prompt para coordenar todos ou um so). Clicar numa persona na lateral abre uma espiada para responder rapido. Novo: Tamanho da interface em Configuracoes > Aparencia, Alt+1 abre o Time, e o Ctrl+Espaco abre a conversa no Time.",
+  "published_at": "2026-12-09T13:11:52.205Z"
 }
