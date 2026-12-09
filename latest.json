@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.0/clauban.exe",
-  "sha256": "b6ce9c7650f4d6456c3dff9dd95f00a412722b0829b11fe84b2bee37409b6240",
-  "notes": "Time vira a tela inicial: escritorio com as personas, fila de quem te espera e a conversa em tela cheia. A sala de cada persona fica na Equipe, com as conversas e a memoria por dia. Sessoes virou Historico, a lateral ganhou hierarquia (Time e Ao vivo em destaque) e o Clauban passa a ouvir mais eventos do Claude (pergunta e plano respondidos, interrupcao, compactacao). Reinstale os hooks em Configuracoes uma vez.",
-  "published_at": "2026-12-09T11:34:57.084Z"
+  "version": "0.5.1",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.1/clauban.exe",
+  "sha256": "4c07861fd58eca609a959af6a140eb5624e04bff3fde3301ef4057c6f78c444f",
+  "notes": "Na caixa do chat agora da para escolher a permissao (Manual, Aceitar edicoes, Plano, Auto) e o modelo da conversa, e o texto das mensagens pode ser selecionado e copiado.",
+  "published_at": "2026-12-09T11:48:53.818Z"
 }
