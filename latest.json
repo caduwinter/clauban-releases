@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.3/clauban.exe",
-  "sha256": "a2eaf0d8042891fdf7862ec780f119555af53a63eef5a5de7eae9f3cfe664d8d",
-  "notes": "No Time: clique numa conversa para pôla na mesa ao lado (varios terminais vivos, com um prompt para coordenar todos ou um so). Clicar numa persona na lateral abre uma espiada para responder rapido. Novo: Tamanho da interface em Configuracoes > Aparencia, Alt+1 abre o Time, e o Ctrl+Espaco abre a conversa no Time.",
-  "published_at": "2026-12-09T13:11:52.205Z"
+  "version": "0.5.4",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.4/clauban.exe",
+  "sha256": "7eb3a8adb7f21a6d1cc47fce599b5ba8dc31024aa10af18de3e2182da9199aa0",
+  "notes": "Ao abrir o app, as conversas que estavam abertas voltam a rodar sozinhas (as das personas primeiro). Botao direito em toda conversa (Time, mesa, lateral, Historico, Ao vivo, espiada) com Fechar, Apagar e Copiar contexto em JSON. Titulos das conversas em destaque e a previa do nome ao criar conversa pelo Time.",
+  "published_at": "2026-12-09T14:03:24.957Z"
 }
