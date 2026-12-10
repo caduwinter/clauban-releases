@@ -1,7 +1,7 @@
 {
-  "version": "0.5.9",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.9/clauban.exe",
-  "sha256": "beefbf98f3107bdfacf231c30169a791edd4eec8b8ab4738397052f9bd262beb",
-  "notes": "As conversas saem do menu lateral e abrem sempre no Ao vivo ou na Mesa; a lista do Time traz todos os terminais abertos",
-  "published_at": "2026-12-10T14:02:27.053Z"
+  "version": "0.5.10",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.10/clauban.exe",
+  "sha256": "fe690f2cfe52223af4bb74b9b8328e4c93365328745fdf7d176f50bc5ab1fb43",
+  "notes": "Cada conversa abre uma vez so (antes podia ligar varios Claudes na mesma); clicar numa persona sempre comeca conversa nova; Mesa do Time nova: arrastar, ampliar no centro, ultimo pedido e terminais que nao tremem",
+  "published_at": "2026-12-10T14:50:35.044Z"
 }
