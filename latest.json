@@ -1,7 +1,7 @@
 {
-  "version": "0.5.11",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.11/clauban.exe",
-  "sha256": "4c979313be77289279e82bed4898550ddee067b84ee533c30543974691f42012",
-  "notes": "Cabecalho da Mesa com um cursor so e botoes faceis de acertar. Personas penduradas no poleiro, cada uma com o seu acessorio, e as secoes do Time mostram a tela de quem trabalha e a entrega de quem terminou.",
-  "published_at": "2026-12-10T17:31:17.640Z"
+  "version": "0.5.12",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.12/clauban.exe",
+  "sha256": "806d096205328fa705031d714f9224dc2d5bd78bec26b685edf67fea87dbcdbe",
+  "notes": "Cada conversa sabe de qual persona ela e em qualquer PC: as que vem pelo espelho ja aparecem com a persona certa.",
+  "published_at": "2026-12-10T19:44:02.297Z"
 }
