@@ -1,7 +1,7 @@
 {
-  "version": "0.5.10",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.10/clauban.exe",
-  "sha256": "fe690f2cfe52223af4bb74b9b8328e4c93365328745fdf7d176f50bc5ab1fb43",
-  "notes": "Cada conversa abre uma vez so (antes podia ligar varios Claudes na mesma); clicar numa persona sempre comeca conversa nova; Mesa do Time nova: arrastar, ampliar no centro, ultimo pedido e terminais que nao tremem",
-  "published_at": "2026-12-10T14:50:35.044Z"
+  "version": "0.5.11",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.11/clauban.exe",
+  "sha256": "4c979313be77289279e82bed4898550ddee067b84ee533c30543974691f42012",
+  "notes": "Cabecalho da Mesa com um cursor so e botoes faceis de acertar. Personas penduradas no poleiro, cada uma com o seu acessorio, e as secoes do Time mostram a tela de quem trabalha e a entrega de quem terminou.",
+  "published_at": "2026-12-10T17:31:17.640Z"
 }
