@@ -1,7 +1,7 @@
 {
-  "version": "0.5.8",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.8/clauban.exe",
-  "sha256": "363efbe371735e0da19cc0ae0a2c4df6f167b5ffcc454f221ddad2cb2d028116",
-  "notes": "Tamanho do contexto de cada conversa no cabecalho da mesa, da estacao e do Ao vivo. A espiada da persona abre conversa nova quando a ultima esta grande e parada. Recaps do Claude desligados nas conversas abertas pelo app (menos chamadas). Titulos como Nova conversa dao lugar ao pedido de verdade.",
-  "published_at": "2026-12-09T18:20:39.951Z"
+  "version": "0.5.9",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.9/clauban.exe",
+  "sha256": "beefbf98f3107bdfacf231c30169a791edd4eec8b8ab4738397052f9bd262beb",
+  "notes": "As conversas saem do menu lateral e abrem sempre no Ao vivo ou na Mesa; a lista do Time traz todos os terminais abertos",
+  "published_at": "2026-12-10T14:02:27.053Z"
 }
