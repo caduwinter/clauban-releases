@@ -1,7 +1,7 @@
 {
-  "version": "0.5.13",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.13/clauban.exe",
-  "sha256": "37d54f83f1ecd1523d1d97df5ea8a1669ef37af66b8b404ad20df827d63ca168",
-  "notes": "Busca do ctrl+espaco acha os comandos que o Claude rodou e fica pronta ao abrir o app; as abas mostram o nome real da conversa em todo lugar.",
-  "published_at": "2026-12-14T17:41:45.599Z"
+  "version": "0.5.14",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.14/clauban.exe",
+  "sha256": "46f9d10bbab6d9bd5ef41dc5bc737454d15410a5c043e3575d4f3eaba9fb1660",
+  "notes": "Busca de conversas responde na hora enquanto le pela primeira vez; botoes para fechar as conversas paradas, com Desfazer.",
+  "published_at": "2026-12-14T19:12:23.209Z"
 }
