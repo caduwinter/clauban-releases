@@ -1,7 +1,7 @@
 {
-  "version": "0.5.12",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.12/clauban.exe",
-  "sha256": "806d096205328fa705031d714f9224dc2d5bd78bec26b685edf67fea87dbcdbe",
-  "notes": "Cada conversa sabe de qual persona ela e em qualquer PC: as que vem pelo espelho ja aparecem com a persona certa.",
-  "published_at": "2026-12-10T19:44:02.297Z"
+  "version": "0.5.13",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.13/clauban.exe",
+  "sha256": "37d54f83f1ecd1523d1d97df5ea8a1669ef37af66b8b404ad20df827d63ca168",
+  "notes": "Busca do ctrl+espaco acha os comandos que o Claude rodou e fica pronta ao abrir o app; as abas mostram o nome real da conversa em todo lugar.",
+  "published_at": "2026-12-14T17:41:45.599Z"
 }
