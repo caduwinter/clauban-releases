@@ -1,7 +1,7 @@
 {
-  "version": "0.5.15",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.15/clauban.exe",
-  "sha256": "327985cc9c3fb39a68d7cdc81f13c2de0643c3cc1cce1a7e7eedf5f0cf0afb3c",
-  "notes": "Tela inicial nova e mais calma quando nada esta aberto, com as laterais e a busca (ctrl+espaco) redesenhadas. Conversas que vieram do Mac abrem na pasta certa do WSL.",
-  "published_at": "2026-12-15T20:00:04.408Z"
+  "version": "0.5.16",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.16/clauban.exe",
+  "sha256": "dc82c56586dd3c44a05bf33e785b0dc1ad07340ef43968f9cb4579db1f5325d4",
+  "notes": "Hooks no WSL nao dependem mais de um programa do Windows e nao falham quando ele demora; o Clauban avisa quando o WSL para de responder. Atualize os hooks em Configuracoes, Avancado.",
+  "published_at": "2026-12-17T11:26:32.937Z"
 }
