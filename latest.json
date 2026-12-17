@@ -1,7 +1,7 @@
 {
-  "version": "0.5.16",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.16/clauban.exe",
-  "sha256": "dc82c56586dd3c44a05bf33e785b0dc1ad07340ef43968f9cb4579db1f5325d4",
-  "notes": "Hooks no WSL nao dependem mais de um programa do Windows e nao falham quando ele demora; o Clauban avisa quando o WSL para de responder. Atualize os hooks em Configuracoes, Avancado.",
-  "published_at": "2026-12-17T11:26:32.937Z"
+  "version": "0.5.17",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.17/clauban.exe",
+  "sha256": "0e4383905c0c8e294cdaadb6c2c36c396e16bde1646db7f50aed9caa139cc70f",
+  "notes": "Sem o balao que ficava avisando que o WSL parou: agora e so um texto pequeno na barra de titulo, que aparece se passar de 45 segundos e some sozinho. E o Clauban passou a abrir bem menos processos do WSL para ler as mudancas do git.",
+  "published_at": "2026-12-17T17:04:17.777Z"
 }
