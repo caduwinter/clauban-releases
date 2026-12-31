@@ -1,7 +1,7 @@
 {
-  "version": "0.5.18",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.18/clauban.exe",
-  "sha256": "0b828915c12e7f2cbcbe45ea6d1cbd833430596a552f9a9bf8cbb53fbd6ac725",
-  "notes": "Mais de uma conta do Claude: em Configuracoes, Contas, voce poe a ordem de prioridade e quando trocar. Cada chat mostra em que conta esta e deixa trocar ali mesmo, e o uso de todas aparece no pe da lateral. O cabecalho dos chats foi redesenhado e cabe em painel estreito. Renomear voltou a funcionar no Time e na mesa, e o nome antigo nao volta mais sozinho.",
-  "published_at": "2026-12-31T15:18:04.840Z"
+  "version": "0.5.19",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.19/clauban.exe",
+  "sha256": "4ef5bab7611e8295b94f466efb068f2ae0f55e4f2629e537bd8249373def5fbc",
+  "notes": "Contas do Claude tambem no terminal comum: ele abre na conta da janela, mostra qual e e deixa trocar sem reabrir. Entrar em outra conta ficou simples: voce autoriza no navegador e o Clauban guarda o resto, sem copiar token. Cada perfil tem a sua lista de contas. Num perfil com pasta propria, o claude digitado no bash agora usa o login dele, e nao mais o do principal.",
+  "published_at": "2026-12-31T16:42:50.240Z"
 }
