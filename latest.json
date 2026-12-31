@@ -1,7 +1,7 @@
 {
-  "version": "0.5.20",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.20/clauban.exe",
-  "sha256": "89a5c0350787987483e8a1ef32a1d0adb4e78c31a346582f3d913cec77c1a527",
-  "notes": "Trocar a conta de um chat ficou mais claro: se ele esta respondendo, o selo diz para qual conta vai e o menu explica que espera a resposta acabar. Com pressa, use Interromper e trocar ja: a mesma conversa reabre na outra conta.",
-  "published_at": "2026-12-31T17:00:07.784Z"
+  "version": "0.5.21",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.21/clauban.exe",
+  "sha256": "61713acd242cbeba133f5b1f6151fe073405d13f94ea840111946fd74be331d5",
+  "notes": "Comece um chat direto na conta que quiser: a Nova sessao tem o botao da conta, a setinha ao lado dela tambem, e o botao direito numa persona abre a conversa na outra conta. O chat fica nela. E um chat vazio, que antes ficava preso, agora troca de conta em poucos segundos.",
+  "published_at": "2026-12-31T17:16:38.705Z"
 }
