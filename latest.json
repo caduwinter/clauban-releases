@@ -1,7 +1,7 @@
 {
-  "version": "0.5.17",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.17/clauban.exe",
-  "sha256": "0e4383905c0c8e294cdaadb6c2c36c396e16bde1646db7f50aed9caa139cc70f",
-  "notes": "Sem o balao que ficava avisando que o WSL parou: agora e so um texto pequeno na barra de titulo, que aparece se passar de 45 segundos e some sozinho. E o Clauban passou a abrir bem menos processos do WSL para ler as mudancas do git.",
-  "published_at": "2026-12-17T17:04:17.777Z"
+  "version": "0.5.18",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.18/clauban.exe",
+  "sha256": "0b828915c12e7f2cbcbe45ea6d1cbd833430596a552f9a9bf8cbb53fbd6ac725",
+  "notes": "Mais de uma conta do Claude: em Configuracoes, Contas, voce poe a ordem de prioridade e quando trocar. Cada chat mostra em que conta esta e deixa trocar ali mesmo, e o uso de todas aparece no pe da lateral. O cabecalho dos chats foi redesenhado e cabe em painel estreito. Renomear voltou a funcionar no Time e na mesa, e o nome antigo nao volta mais sozinho.",
+  "published_at": "2026-12-31T15:18:04.840Z"
 }
