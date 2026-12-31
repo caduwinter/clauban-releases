@@ -1,7 +1,7 @@
 {
-  "version": "0.5.22",
-  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.22/clauban.exe",
-  "sha256": "4e897a1a54cf232c96fabc42d5a36a83fac972f2e09873fc484648aabb614e39",
-  "notes": "Quando uma conta do Claude acaba, a conversa segue sozinha na outra (da para desligar em Configuracoes, Contas), e o painel, o notch e a lateral mostram as duas contas ao mesmo tempo. Menus, abas e listas ganharam um movimento so: abrem do botao clicado, saem suaves e o realce desliza de um item para o outro.",
-  "published_at": "2026-12-31T19:15:54.443Z"
+  "version": "0.5.23",
+  "url": "https://github.com/caduwinter/clauban-releases/releases/download/v0.5.23/clauban.exe",
+  "sha256": "2cc3cff211b9fa24ca78cf7343cce5a294879992045bd933443554f50bfb5f43",
+  "notes": "O botão Nova sessão fica fixo no alto do Time, mesmo com um chat aberto. O que abre no lugar (grupo do Histórico, lição, skill, arquivo e pasta da Revisar) e o que sai de uma lista agora desliza em vez de pular. As dicas dos botões passam de um para o outro sem piscar e não cobrem mais o menu lateral.",
+  "published_at": "2026-12-31T20:01:43.591Z"
 }
